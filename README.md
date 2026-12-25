@@ -8,7 +8,7 @@
 <img src="https://github.com/VibhanshuPandey/VibhanshuPandey/assets/11766476/cecc4351-280d-4868-90a4-c7ac90790155"/>
 
 <div align="center">
-  🔭 Building AI-powered learning products at an ed-tech startup
+  🔭 Building AI workflow automation and AI-powered learning products at an AI startup
 
   🎬 Working on **[FocalPass](https://github.com/VibhanshuPandey/focalpass)**: see the screen from your seat before you book it
 
