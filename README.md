@@ -99,6 +99,22 @@
   <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git">
 </a>
 
+<a href="https://www.rust-lang.org/">
+  <img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust">
+</a>
+
+<a href="https://webassembly.org/">
+  <img src="https://skillicons.dev/icons?i=wasm&theme=dark" alt="WebAssembly">
+</a>
+
+<a href="https://pnpm.io/">
+  <img src="https://skillicons.dev/icons?i=pnpm&theme=dark" alt="pnpm">
+</a>
+
+<a href="https://www.postman.com/">
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman">
+</a>
+
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
   <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML">
 </a>
