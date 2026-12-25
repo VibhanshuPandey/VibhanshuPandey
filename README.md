@@ -2,24 +2,40 @@
 
 
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Vibhanshu+Pandey!;" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Vibhanshu+Pandey!;+AI+%26+Computer+Vision+Engineer;+I+build+3D+for+the+web;" />
 </h1>
 </br>
-<img src =https://github.com/VibhanshuPandey/VibhanshuPandey/assets/11766476/cecc4351-280d-4868-90a4-c7ac90790155)/>
+<img src="https://github.com/VibhanshuPandey/VibhanshuPandey/assets/11766476/cecc4351-280d-4868-90a4-c7ac90790155"/>
 
 <div align="center">
-  🔭 I’m currently working on learning to build a fully-fledged e-commerce website & Computer Vision Projects
- 
-  🌱 I’m currently learning **Machine Learning, Node.js, MLOps**
+  🔭 Building AI-powered study tools for UPSC aspirants at **Aptness AI**
 
-  👯 I’m looking to collaborate on computer vision-related projects.
+  🎬 Working on **[FocalPass](https://github.com/VibhanshuPandey/focalpass)**: see the screen from your seat before you book it
+
+  📷 Training CCTV detection models: YOLO, ONNX, running right in the browser
+
+  🌱 Going deeper into **MLOps, edge AI and LLM agents**
+
+  💼 Open to software engineering, AI and computer vision roles
+
+  🌐 [vibhanshupandey.com](https://vibhanshupandey.com)
+</div>
+
+<h2 align="center">🚀 Featured Projects 🚀</h2>
+<div align="center">
+  <a href="https://github.com/VibhanshuPandey/focalpass"><img width=390 src="https://github-readme-stats.vercel.app/api/pin/?username=VibhanshuPandey&repo=focalpass&show_owner=false&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="focalpass"/></a>
+  <a href="https://github.com/VibhanshuPandey/framelock"><img width=390 src="https://github-readme-stats.vercel.app/api/pin/?username=VibhanshuPandey&repo=framelock&show_owner=false&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="framelock"/></a>
+  <br/>
+  <a href="https://github.com/VibhanshuPandey/Medical-Imaging"><img width=390 src="https://github-readme-stats.vercel.app/api/pin/?username=VibhanshuPandey&repo=Medical-Imaging&show_owner=false&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="Medical-Imaging"/></a>
+  <a href="https://github.com/VibhanshuPandey/SWAH-CHATBOT"><img width=390 src="https://github-readme-stats.vercel.app/api/pin/?username=VibhanshuPandey&repo=SWAH-CHATBOT&show_owner=false&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="SWAH-CHATBOT"/></a>
 </div>
 
 <h1 align="center">
  📫Connect with Me 📫
 </h1>
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/vibhanshu-pandey-1092621b8)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vibhanshupandey1)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-ff6f00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vibhanshupandey.com)
 [![Twitter](https://img.shields.io/badge/-Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Vibhans87687723)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me%20on%20Gmail-critical?style=for-the-badge&logo=gmail)](mailto:pandeyvibhanshu007@gmail.com)
 [![Discord Server](https://img.shields.io/discord/1213134833837019237?color=blue&label=Discord&logo=discord&style=for-the-badge)](https://discord.gg/TPFz3JQE)
@@ -29,6 +45,58 @@
 <div align="center">
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
   <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript">
+</a>
+
+<a href="https://www.typescriptlang.org/">
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript">
+</a>
+
+<a href="https://threejs.org/">
+  <img src="https://skillicons.dev/icons?i=threejs&theme=dark" alt="Three.js">
+</a>
+
+<a href="https://tailwindcss.com/">
+  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS">
+</a>
+
+<a href="https://fastapi.tiangolo.com/">
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI">
+</a>
+
+<a href="https://opencv.org/">
+  <img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV">
+</a>
+
+<a href="https://scikit-learn.org/">
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="scikit-learn">
+</a>
+
+<a href="https://www.docker.com/">
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker">
+</a>
+
+<a href="https://www.postgresql.org/">
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL">
+</a>
+
+<a href="https://supabase.com/">
+  <img src="https://skillicons.dev/icons?i=supabase&theme=dark" alt="Supabase">
+</a>
+
+<a href="https://www.blender.org/">
+  <img src="https://skillicons.dev/icons?i=blender&theme=dark" alt="Blender">
+</a>
+
+<a href="https://vitest.dev/">
+  <img src="https://skillicons.dev/icons?i=vitest&theme=dark" alt="Vitest">
+</a>
+
+<a href="https://www.cloudflare.com/">
+  <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" alt="Cloudflare">
+</a>
+
+<a href="https://git-scm.com/">
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git">
 </a>
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
@@ -180,4 +248,4 @@
   <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VibhanshuPandey&layout=compact&title_color=ff6f00&text_color=585858&bg_color=00000000" alt="top langs"/>
 </div>
 
-<be>
+<br/>
