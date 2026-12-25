@@ -38,7 +38,7 @@
 [![Portfolio](https://img.shields.io/badge/-Portfolio-ff6f00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vibhanshupandey.com)
 [![X](https://img.shields.io/badge/-X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Vibhans87687723)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me%20on%20Gmail-critical?style=for-the-badge&logo=gmail)](mailto:pandeyvibhanshu007@gmail.com)
-[![Discord Server](https://img.shields.io/discord/1213134833837019237?color=blue&label=Discord&logo=discord&style=for-the-badge)](https://discord.gg/TPFz3JQE)
+[![Discord](https://img.shields.io/badge/Discord-__vibhanshu-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/761630941364879361)
 
 <h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <br/>
