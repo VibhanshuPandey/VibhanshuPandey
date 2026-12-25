@@ -2,7 +2,7 @@
 
 
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Vibhanshu+Pandey!;+AI+%26+Computer+Vision+Engineer;+I+build+3D+for+the+web;" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Vibhanshu+Pandey!;+AI+%26+Computer+Vision+Engineer;+I+build+3D+for+the+web;" />
 </h1>
 </br>
 <img src="https://github.com/VibhanshuPandey/VibhanshuPandey/assets/11766476/cecc4351-280d-4868-90a4-c7ac90790155"/>
@@ -36,7 +36,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vibhanshupandey1)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-ff6f00?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vibhanshupandey.com)
-[![Twitter](https://img.shields.io/badge/-Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Vibhans87687723)
+[![X](https://img.shields.io/badge/-X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Vibhans87687723)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me%20on%20Gmail-critical?style=for-the-badge&logo=gmail)](mailto:pandeyvibhanshu007@gmail.com)
 [![Discord Server](https://img.shields.io/discord/1213134833837019237?color=blue&label=Discord&logo=discord&style=for-the-badge)](https://discord.gg/TPFz3JQE)
 
@@ -225,7 +225,7 @@
   <br>
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VibhanshuPandey/VibhanshuPandey/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VibhanshuPandey/VibhanshuPandey/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VibhanshuPandey/VibhanshuPandey/output/github-contribution-grid-snake.svg" />
     <img alt="github-snake" src="https://raw.githubusercontent.com/VibhanshuPandey/VibhanshuPandey/output/github-contribution-grid-snake.svg" />
   </picture>
@@ -242,7 +242,7 @@
 
 <div align=center>
   <img width=390 src="https://streak-stats.demolab.com/?user=vibhanshupandey&theme=default&background=00000000&border=f2f2f2&stroke=6c6c6c&ring=ff6f00&fire=ff6f00&currStreakNum=ff6f00&sideNums=ff6f00&currStreakLabel=ff6f00&sideLabels=ff6f00&dates=ff6f00&excludeDaysLabel=ff6f00"        alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=vibhanshupandey&show_icons=true&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="readme stats"/>
+  <img width=390 src="https://github-readme-stats.vercel.app/api?username=vibhanshupandey&show_icons=true&include_all_commits=true&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="readme stats"/>
   
   <br/>
   <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VibhanshuPandey&layout=compact&title_color=ff6f00&text_color=585858&bg_color=00000000" alt="top langs"/>
