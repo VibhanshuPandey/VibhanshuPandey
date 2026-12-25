@@ -8,7 +8,7 @@
 <img src="https://github.com/VibhanshuPandey/VibhanshuPandey/assets/11766476/cecc4351-280d-4868-90a4-c7ac90790155"/>
 
 <div align="center">
-  🔭 Building AI-powered study tools for UPSC aspirants at **Aptness AI**
+  🔭 Building AI-powered learning products at an ed-tech startup
 
   🎬 Working on **[FocalPass](https://github.com/VibhanshuPandey/focalpass)**: see the screen from your seat before you book it
 
