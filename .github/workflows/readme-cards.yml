@@ -48,14 +48,6 @@ jobs:
           path: profile/pin-SWAH-CHATBOT.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: wakatime
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: wakatime
-          options: "username=vibhanshupandey&api_domain=wakapi.dev&bg_color=00000000&title_color=ff6f00&icon_color=ff6f00&text_color=ff6f00&custom_title=Wakapi%20Week%20Stats&layout=compact"
-          path: profile/wakatime.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
       - name: stats
         uses: stats-organization/github-readme-stats-action@v2
         with:

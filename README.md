@@ -23,11 +23,11 @@
 
 <h2 align="center">🚀 Featured Projects 🚀</h2>
 <div align="center">
-  <a href="https://github.com/VibhanshuPandey/focalpass"><img width=390 src="https://github-readme-stats.vercel.app/api/pin/?username=VibhanshuPandey&repo=focalpass&show_owner=false&description_lines_count=3&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="focalpass"/></a>
-  <a href="https://github.com/VibhanshuPandey/framelock"><img width=390 src="https://github-readme-stats.vercel.app/api/pin/?username=VibhanshuPandey&repo=framelock&show_owner=false&description_lines_count=3&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="framelock"/></a>
+  <a href="https://github.com/VibhanshuPandey/focalpass"><img width=390 src="./profile/pin-focalpass.svg" alt="focalpass"/></a>
+  <a href="https://github.com/VibhanshuPandey/framelock"><img width=390 src="./profile/pin-framelock.svg" alt="framelock"/></a>
   <br/>
-  <a href="https://github.com/VibhanshuPandey/Medical-Imaging"><img width=390 src="https://github-readme-stats.vercel.app/api/pin/?username=VibhanshuPandey&repo=Medical-Imaging&show_owner=false&description_lines_count=3&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="Medical-Imaging"/></a>
-  <a href="https://github.com/VibhanshuPandey/SWAH-CHATBOT"><img width=390 src="https://github-readme-stats.vercel.app/api/pin/?username=VibhanshuPandey&repo=SWAH-CHATBOT&show_owner=false&description_lines_count=3&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="SWAH-CHATBOT"/></a>
+  <a href="https://github.com/VibhanshuPandey/Medical-Imaging"><img width=390 src="./profile/pin-Medical-Imaging.svg" alt="Medical-Imaging"/></a>
+  <a href="https://github.com/VibhanshuPandey/SWAH-CHATBOT"><img width=390 src="./profile/pin-SWAH-CHATBOT.svg" alt="SWAH-CHATBOT"/></a>
 </div>
 
 <h1 align="center">
@@ -258,10 +258,10 @@
 
 <div align=center>
   <img width=390 src="https://streak-stats.demolab.com/?user=vibhanshupandey&theme=default&background=00000000&border=f2f2f2&stroke=6c6c6c&ring=ff6f00&fire=ff6f00&currStreakNum=ff6f00&sideNums=ff6f00&currStreakLabel=ff6f00&sideLabels=ff6f00&dates=ff6f00&excludeDaysLabel=ff6f00"        alt="streak stats"/>
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=vibhanshupandey&show_icons=true&include_all_commits=true&title_color=ff6f00&icon_color=ff6f00&text_color=585858&bg_color=00000000" alt="readme stats"/>
+  <img width=390 src="./profile/stats.svg" alt="readme stats"/>
   
   <br/>
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VibhanshuPandey&layout=compact&title_color=ff6f00&text_color=585858&bg_color=00000000" alt="top langs"/>
+  <img width=325 align="center" src="./profile/top-langs.svg" alt="top langs"/>
 </div>
 
 <br/>
